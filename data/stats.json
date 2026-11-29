@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-11-28",
-  "contributions12m": 1549,
-  "activeDays": 229,
+  "generatedAt": "2026-11-29",
+  "contributions12m": 1545,
+  "activeDays": 228,
   "longestStreak": 14,
   "weekly": [
-    6,
     2,
     2,
     6,
@@ -55,7 +54,8 @@
     45,
     44,
     74,
-    122
+    122,
+    0
   ],
   "yearly": {
     "2020": 1,
@@ -179,6 +179,6 @@
     "pullRequests": 275,
     "reviews": 145,
     "issues": 0,
-    "private": 176
+    "private": 172
   }
 }
