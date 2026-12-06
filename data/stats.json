@@ -1,10 +1,9 @@
 {
-  "generatedAt": "2026-12-05",
-  "contributions12m": 1623,
-  "activeDays": 229,
+  "generatedAt": "2026-12-06",
+  "contributions12m": 1629,
+  "activeDays": 231,
   "longestStreak": 14,
   "weekly": [
-    2,
     2,
     6,
     5,
@@ -55,7 +54,8 @@
     44,
     74,
     122,
-    84
+    86,
+    4
   ],
   "yearly": {
     "2020": 1,
@@ -64,7 +64,7 @@
     "2023": 190,
     "2024": 382,
     "2025": 543,
-    "2026": 1610
+    "2026": 1616
   },
   "mergedPRs": 95,
   "externalRepos": 50,
@@ -176,7 +176,7 @@
   ],
   "focus": {
     "commits": 990,
-    "pullRequests": 307,
+    "pullRequests": 313,
     "reviews": 152,
     "issues": 0,
     "private": 166
