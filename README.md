@@ -13,42 +13,46 @@
 
 <p align="center">
   <b>Senior Frontend Engineer</b> at <a href="https://intelxlabs.com">IntelXLabs</a><br />
-  <sub>React · Next.js · TypeScript · Node.js · Go &nbsp;|&nbsp; 4 years shipping type-safe SPAs and SSR/SSG apps to production</sub>
+  <sub>React · Next.js · TypeScript · Node.js · Go &nbsp;|&nbsp; 4 years shipping type-safe SPAs & SSR/SSG apps to production</sub>
 </p>
 
 <img src="assets/overview.svg" alt="Contribution overview" width="100%" />
 
 ## What I do
 
-I build the frontend layer of products where latency, correctness and maintainability actually matter: real-time systems, typed API boundaries and shared component libraries. I set review standards and pair with design and backend teams.
+I build the frontend layer of products where latency, correctness & maintainability actually matter: real-time systems, typed API boundaries & shared component libraries. I set review standards, pair with design, and backend teams.
 
 | Project | What I built |
 | :-- | :-- |
 | **HaaNaa** <br /><sub>real-money sports prediction</sub> | Next.js dashboard for live wagering. IAM-based RBAC with a Go backend, with permission-scoped UI rendered once at session load. <br />**20K daily users · API response time ↓50%** |
 | **HOAShare** <br /><sub>property & community platform</sub> | A real-time chat SDK: singleton WebSocket, Lexical rich text, voice recording, S3 pipelines. <br />**Bundle size ↓60% across 18+ components** |
-| **HOAShare** <br /><sub>TypeScript layer</sub> | Standardised 40+ API boundaries with tuple-based error handling and exhaustive type guards. <br />**Adopted as the team-wide code review standard** |
+| **HOAShare** <br /><sub>TypeScript layer</sub> | Standardised 40+ API boundaries with tuple-based error handling & exhaustive type guards. <br />**Adopted as the team-wide code review standard** |
 | **Xamtac** <br /><sub>marketing SaaS</sub> | Next.js SaaS with SSR content generation. Turned Figma specs into an accessible React component library; reviewed 50+ PRs a month. <br />**Lead conversion +25% · downtime ↓20%** |
 
-## Things I build on my own
+## Independent Builds
 
-| Project                                                                      | What it does                                                                                                                                                            |
-| :--------------------------------------------------------------------------- | :---------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [**schemind**](https://github.com/aminoxix/schemind)                         | Runtime API shape-drift detection. Zero-dependency npm library with 7 framework adapters across Node, Python and Go, plus a CLI gate that fails CI on breaking changes. |
-| [**fmgr**](https://github.com/aminoxix/fmgr)                                 | Document management system: nested folders, advanced search, audit timeline. Next.js, tRPC, Drizzle, Supabase, UploadThing.                                             |
-| [**namepicker.ai**](https://github.com/aminoxix/namepicker.ai)               | AI-assisted naming, backed by [naamkaran-server](https://github.com/aminoxix/naamkaran-server).                                                                         |
-| [**highliSense**](https://github.com/aminoxix/highliSense-browser-extension) | Browser extension for contextual highlighting, built with Svelte.                                                                                                       |
+*Products, experiments & tools built outside the day job.*
+
+| Project | What it does |
+| :-- | :-- |
+| [**Devsgram**](https://github.com/aminoxix/devsgram) | A developer-first social platform. Bringing the familiarity of social networking to the world of developers, where projects, code & community take centre stage. |
+| [**Passport Snake**](https://github.com/aminoxix/passport-snake) | A Snake game built for the BlackBerry Passport. A little retro gaming, a little hardware nostalgia, and a reminder that interesting software doesn't always need a business model. |
+| [**schemind**](https://github.com/aminoxix/schemind) | Runtime API shape-drift detection. Zero-dependency npm library with 7 framework adapters across Node, Python & Go, plus a CLI gate that fails CI on breaking changes. |
+| [**fmgr**](https://github.com/aminoxix/fmgr) | Document management system: nested folders, advanced search, audit timeline. Next.js, tRPC, Drizzle, Supabase, UploadThing. |
+| [**namepicker.ai**](https://github.com/aminoxix/namepicker.ai) | AI-assisted naming, backed by [naamkaran-server](https://github.com/aminoxix/naamkaran-server). |
+| [**highliSense**](https://github.com/aminoxix/highliSense-browser-extension) | Browser extension for contextual highlighting, built with Svelte. |
 
 ## Open source
 
-<img src="assets/activity.svg" alt="Contribution activity by week and by year" width="100%" />
+<img src="assets/activity.svg" alt="Contribution activity by week & by year" width="100%" />
 <br /><br />
 <img src="assets/oss.svg" alt="Merged pull requests by project, and contribution mix" width="100%" />
 <br /><br />
 
-- **Layer5 / Meshery** (CNCF): CI automation across the ecosystem, including label-commenter workflows, a GraphQL API docs workflow, an error-code utility runner and stargazer notifications. Also `mesheryctl pattern delete`.
-- **AsyncAPI**: governance automation that converts the TSC board config from YAML to JSON, and the community and board pages on the website.
+- **Layer5 / Meshery** (CNCF): CI automation across the ecosystem, including label-commenter workflows, a GraphQL API docs workflow, an error-code utility runner & stargazer notifications. Also `mesheryctl pattern delete`.
+- **AsyncAPI**: governance automation that converts the TSC board config from YAML to JSON, and the community & board pages on the website.
 - **Devicon, Jenkins X, CHAOSS, CNCF artwork**: new icons (JetBrains, Prometheus), a mobile-view docs fix, GSoC ideas docs, and service mesh performance assets.
-- **Community**: founded [DEVSTRONS](https://devstrons.org), a 500+ developer open-source community, as a GitHub Campus Expert and Postman Student Leader. Organised BUGTRONS, the first student-run debugging contest and conference.
+- **Community**: founded [DEVSTRONS](https://devstrons.org), a 500+ developer open-source community, as a GitHub Campus Expert & Postman Student Leader. Organised BUGTRONS, the first student-run debugging contest & conference.
 
 ## Stack
 
